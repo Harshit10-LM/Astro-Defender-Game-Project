@@ -1,9 +1,16 @@
 fileFormatVersion: 2
-guid: f7f761ff58e2f4d40b0693688fe3ac47
+guid: 179ab00f9217fff40829bbd1acd705fe
+AssetOrigin:
+  serializedVersion: 1
+  productId: 326914
+  packageName: Tiny Space Ships
+  packageVersion: 1.0
+  assetPath: Assets/Tiny Ships/Art/tinyShip15.png
+  uploadId: 776339
 TextureImporter:
   internalIDToNameTable: []
   externalObjects: {}
-  serializedVersion: 12
+  serializedVersion: 13
   mipmaps:
     mipMapMode: 0
     enableMipMap: 0
@@ -67,9 +74,9 @@ TextureImporter:
   swizzle: 50462976
   cookieLightType: 0
   platformSettings:
-  - serializedVersion: 3
+  - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 512
+    maxTextureSize: 256
     resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 0
@@ -80,7 +87,7 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 3
+  - serializedVersion: 4
     buildTarget: Standalone
     maxTextureSize: 2048
     resizeAlgorithm: 0
@@ -93,7 +100,7 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 3
+  - serializedVersion: 4
     buildTarget: Server
     maxTextureSize: 2048
     resizeAlgorithm: 0
@@ -106,241 +113,266 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 256
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: tinyShip11_0
+      name: tinyShip15_0
       rect:
         serializedVersion: 2
         x: 0
-        y: 28
-        width: 36
-        height: 28
+        y: 26
+        width: 38
+        height: 26
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 370abf7841a3f5e4f92e45d4effb4a80
-      internalID: 41295078
+      spriteID: 86e68c343ed077c4fafa0f40744addfc
+      internalID: -359354681
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tinyShip11_1
+      name: tinyShip15_1
       rect:
         serializedVersion: 2
-        x: 37
-        y: 28
-        width: 36
-        height: 28
+        x: 39
+        y: 26
+        width: 38
+        height: 26
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 3a878b6c81d27124cbfefa14b34c5351
-      internalID: -82997992
+      spriteID: 2dd66e3a28185ee48a89965d614e0e68
+      internalID: -947349194
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tinyShip11_2
+      name: tinyShip15_2
       rect:
         serializedVersion: 2
-        x: 74
-        y: 28
-        width: 36
-        height: 28
+        x: 78
+        y: 26
+        width: 38
+        height: 26
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: e5bd2761171b3994bb9246f29d211232
-      internalID: 1174481001
+      spriteID: 3e78614d040b03d46a251878c72c9c49
+      internalID: -611071387
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tinyShip11_3
+      name: tinyShip15_3
       rect:
         serializedVersion: 2
-        x: 111
-        y: 28
-        width: 36
-        height: 28
+        x: 117
+        y: 26
+        width: 38
+        height: 26
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: bf1304bfd6b26e0488ed77851ce2921d
-      internalID: 858035195
+      spriteID: 71ff1fe5fea00984d913451d99c8a0d7
+      internalID: -112660020
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tinyShip11_4
+      name: tinyShip15_4
       rect:
         serializedVersion: 2
-        x: 148
-        y: 28
-        width: 36
-        height: 28
+        x: 156
+        y: 26
+        width: 38
+        height: 26
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 1f640004e7ff28f4eadf966e3fef653b
-      internalID: 498658374
+      spriteID: 53caf6fe1af1acb40a2bd912ece1392d
+      internalID: 1777644798
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tinyShip11_5
+      name: tinyShip15_5
       rect:
         serializedVersion: 2
-        x: 185
-        y: 28
-        width: 36
-        height: 28
+        x: 195
+        y: 26
+        width: 38
+        height: 26
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 4bf16f73780493e4c842bed8e4508f0f
-      internalID: 129868545
+      spriteID: effac5eab701d594d9b70ebbd51fa418
+      internalID: -1828739895
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tinyShip11_6
-      rect:
-        serializedVersion: 2
-        x: 222
-        y: 28
-        width: 36
-        height: 28
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 964b55393fcaf064e8925fd4bc0c81e6
-      internalID: 572753195
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: tinyShip11_7
+      name: tinyShip15_6
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 36
-        height: 28
+        width: 38
+        height: 26
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: c1f0a03028f83384cb19796f4e0c7b80
-      internalID: -1193620922
+      spriteID: a86944542d1fbe74f852ba44d6847190
+      internalID: 1886967422
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tinyShip11_8
+      name: tinyShip15_7
       rect:
         serializedVersion: 2
-        x: 37
+        x: 39
         y: 0
-        width: 36
-        height: 28
+        width: 38
+        height: 26
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 75e8cb284885d674491005992b004331
-      internalID: 1854466169
+      spriteID: ef743375052486f43b6d6670573e1b6d
+      internalID: 395936732
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tinyShip11_9
+      name: tinyShip15_8
       rect:
         serializedVersion: 2
-        x: 74
+        x: 78
         y: 0
-        width: 36
-        height: 28
+        width: 38
+        height: 26
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 9d37990e68ff9f046910203b20942899
-      internalID: 1173319167
+      spriteID: 5ce228592e9ed944a8b69743213dabff
+      internalID: 639523643
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tinyShip11_10
+      name: tinyShip15_9
       rect:
         serializedVersion: 2
-        x: 111
+        x: 117
         y: 0
-        width: 36
-        height: 28
+        width: 38
+        height: 26
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 1ab07f5fceddba045a75e5ba30631380
-      internalID: -452186805
+      spriteID: dd6c152da1066b644a23c6ed2ad01e7f
+      internalID: -1959215579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tinyShip15_10
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 0
+        width: 38
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 415c5082197f9cc458d5d159803dd09e
+      internalID: 1253079948
       vertices: []
       indices: 
       edges: []
       weights: []
     outline: []
+    customData: 
     physicsShape: []
     bones: []
     spriteID: 5e97eb03825dee720800000000000000
@@ -350,27 +382,22 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
     nameFileIdTable:
-      tinyShip11_0: 41295078
-      tinyShip11_1: -82997992
-      tinyShip11_10: -452186805
-      tinyShip11_2: 1174481001
-      tinyShip11_3: 858035195
-      tinyShip11_4: 498658374
-      tinyShip11_5: 129868545
-      tinyShip11_6: 572753195
-      tinyShip11_7: -1193620922
-      tinyShip11_8: 1854466169
-      tinyShip11_9: 1173319167
+      tinyShip15_0: -359354681
+      tinyShip15_1: -947349194
+      tinyShip15_10: 1253079948
+      tinyShip15_2: -611071387
+      tinyShip15_3: -112660020
+      tinyShip15_4: 1777644798
+      tinyShip15_5: -1828739895
+      tinyShip15_6: 1886967422
+      tinyShip15_7: 395936732
+      tinyShip15_8: 639523643
+      tinyShip15_9: -1959215579
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
   assetBundleName: 
   assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 326914
-  packageName: Tiny Space Ships
-  packageVersion: 1.0
-  assetPath: Assets/Tiny Ships/Art/tinyShip11.png
-  uploadId: 776339
